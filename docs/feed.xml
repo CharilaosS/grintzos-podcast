@@ -10,7 +10,17 @@
 <itunes:image href="https://charilaoss.github.io/grintzos-podcast/cover.jpg"/>
 <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
-<lastBuildDate>Sun, 27 Dec 2026 11:19:08 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 13:31:33 +0000</lastBuildDate>
+<item>
+<title>1143. Ὁμιλία τοῦ π. Ἰωάννου Γρίντζου Κυριακή μετά τήν Χριστοῦ Γέννησιν</title>
+<guid isPermaLink="false">agia-triada-audio-12121</guid>
+<link>https://agia-triada-panorama.gr/audio/</link>
+<pubDate>Sun, 27 Dec 2026 12:00:00 +0300</pubDate>
+<description>Κυριακοδρομιο · 27/12/2026 · https://agia-triada-panorama.gr/audio/</description>
+<enclosure url="https://agia-triada-panorama.gr/wp-content/uploads/2026/12/261227-%CE%9A%CE%94%CE%A1.mp3" length="6808643" type="audio/mpeg"/>
+<itunes:duration>14:11</itunes:duration>
+<itunes:episode>1143</itunes:episode>
+</item>
 <item>
 <title>1124. Ὁμιλία τοῦ π. Ἰωάννου Γρίντζου Κυριακή τῶν ἁγίων Προπατόρων</title>
 <guid isPermaLink="false">agia-triada-audio-12049</guid>
